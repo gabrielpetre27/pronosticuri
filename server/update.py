@@ -4,7 +4,7 @@ import os, json, datetime, requests
 KEY = os.environ["APIFOOTBALL_KEY"]
 LEAGUES = {39: "Premier League", 140: "La Liga", 135: "Serie A", 78: "Bundesliga", 61: "Ligue 1", 283: "Superliga România"}
 SEASON = 2026
-DAYS = 1
+DAYS = 3
 H = {"x-apisports-key": KEY}
 BASE = "https://v3.football.api-sports.io"
 
